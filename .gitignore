@@ -1,0 +1,10 @@
+# Hasil render dan file sementara
+*.mp4
+*.mov
+*.wav
+*.mp3
+output/
+render/
+tmp/
+.DS_Store
+Thumbs.db
