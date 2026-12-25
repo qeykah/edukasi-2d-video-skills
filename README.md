@@ -105,3 +105,11 @@ Periksa fakta, angka, satuan, frame, konsistensi tokoh, anti 3D, audio, dan teks
 - Musik dan efek suara harus berhak dipakai. Peringatan hak cipta tetap berlaku.
 - Label konten AI mengikuti aturan platform bila video dibuat dengan AI.
 - Produksi besar dan publikasi menunggu persetujuan pemilik kanal.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk penjelasan visual bergerak dan diagram hidup yang mudah diikuti.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
